@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -17,7 +17,10 @@
           id="aadhar"
           placeholder="XXXX XXXX XXXX"
           maxlength="14"
-          oninput="formatAadhar(event); validateInput();"
+          oninput="
+            formatAadhar(event);
+            validateInput();
+          "
         />
       </div>
       <button id="sendBtn" class="send-btn" onclick="sendOtp()" disabled>
@@ -30,7 +33,7 @@
           id="otp"
           placeholder="Enter OTP"
           maxlength="6"
-          oninput="validateInput();"
+          oninput="validateInput()"
         />
       </div>
       <button id="submitBtn" class="submit-btn" onclick="submitForm()" disabled>
