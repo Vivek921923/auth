@@ -35,6 +35,7 @@ public class Controller {
                         request.getPassword()));
 
         return jwtUtil.generateToken(request.getUsername());
+
     }
 
 }
