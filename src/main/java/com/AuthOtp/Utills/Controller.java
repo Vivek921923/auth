@@ -34,6 +34,8 @@ public class Controller {
                         request.getUsername(),
                         request.getPassword()));
 
+        System.out.println("lofi");
+
         return jwtUtil.generateToken(request.getUsername());
 
     }
